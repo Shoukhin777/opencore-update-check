@@ -1,0 +1,11 @@
+# OpenCore Update Check
+
+> Before an OpenCore update: compares your config.plist with the new Sample.plist, lists what is new, gone or changed, and can add the new settings to a copy.
+
+- README.md
+- tool.py
+- update.py
+- test_tool.py
+
+Limits: It compares the form of the file, not your values. Values of the wrong type are reported and left for you to change. New settings get the value of the sample file, so read the release notes too. XML comments are lost in the copy.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
